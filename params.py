@@ -1,0 +1,22 @@
+# params.py
+PARAMS = {
+    "Q_new_Ah": 4.8,
+    "SOH": 1.0,
+    "R_new_ohm": 0.10,
+    "alpha_R": 2.0,
+    "fQ_T": 1.0,
+    "fR_T": 1.0,
+    "Vmin": 3.0,
+    "P_idle": 0.6,
+    "a0": 0.3,
+    "a1": 1.4,
+    "beta": 1.4,
+    "c0": 0.3,
+    "c1": 2.0,
+    "gammac": 1.8,
+    "n": {"wifi": 0.5, "cell_good": 1.2, "cell_weak": 2.2},
+    "nu": 0.6,
+    "g0": 0.8,
+    "b0": 0.2,
+    "b1": 0.6,
+}
